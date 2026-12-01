@@ -35,9 +35,11 @@ Constraints
 Creating an EVS Disk from a Snapshot
 ------------------------------------
 
-#. Sign in to the console.
+#. Log in to the console.
 
-#. Click |image1| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
+#. Click |image1| in the upper left corner and select the desired region and project.
+
+#. Click |image2| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
 
    The **Elastic Volume Service** page is displayed.
 
@@ -57,8 +59,9 @@ Creating an EVS Disk from a Snapshot
 
 #. Confirm the configuration and click **Submit**.
 
-#. In the disk list, view the disk status.
+#. After the disk is created, view the new disk in the disk list.
 
    When the disk status changes to **Available**, the disk is successfully created.
 
-.. |image1| image:: /_static/images/en-us_image_0000001933286285.jpg
+.. |image1| image:: /_static/images/en-us_image_0000002301561710.png
+.. |image2| image:: /_static/images/en-us_image_0000002301721398.jpg

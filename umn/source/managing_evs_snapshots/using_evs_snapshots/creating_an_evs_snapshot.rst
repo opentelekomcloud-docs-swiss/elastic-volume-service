@@ -35,9 +35,11 @@ Snapshots can only be created for **Available** or **In-use** disks.
 Creating a Snapshot on the **Disks** Page
 -----------------------------------------
 
-#. Sign in to the console.
+#. Log in to the console.
 
-#. Click |image1| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
+#. Click |image1| in the upper left corner and select the desired region and project.
+
+#. Click |image2| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
 
    The **Elastic Volume Service** page is displayed.
 
@@ -96,14 +98,16 @@ Creating a Snapshot on the **Disks** Page
 
    After the snapshot status changes to **Available**, the snapshot has been created.
 
-   |image2|
+   |image3|
 
 Creating a Snapshot on the **Snapshots** Page
 ---------------------------------------------
 
-#. Sign in to the console.
+#. Log in to the console.
 
-#. Click |image3| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
+#. Click |image4| in the upper left corner and select the desired region and project.
+
+#. Click |image5| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
 
    The **Elastic Volume Service** page is displayed.
 
@@ -117,36 +121,36 @@ Creating a Snapshot on the **Snapshots** Page
 
    .. table:: **Table 2** Snapshot parameters
 
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Parameter               | Description                                                                                                                                                                                              | Example Value                   |
-      +=========================+==========================================================================================================================================================================================================+=================================+
-      | Region                  | Mandatory                                                                                                                                                                                                | eu-ch2                          |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | After you select a region, disks in the selected region will be displayed for you to choose from.                                                                                                        |                                 |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Select Disk             | Mandatory                                                                                                                                                                                                | ``-``                           |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | Select a disk for which you want to create a snapshot.                                                                                                                                                   |                                 |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Snapshot Name           | Mandatory                                                                                                                                                                                                | snapshot-01Created_from_evstest |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | The name can contain a maximum of 64 characters.                                                                                                                                                         |                                 |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Snapshot Description    | Optional                                                                                                                                                                                                 | ``-``                           |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | The description can contain up to 255 characters.                                                                                                                                                        |                                 |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Snapshot Type           | The type of the snapshot. Only standard snapshot is supported currently.                                                                                                                                 | Standard snapshot               |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
-      | Advanced Settings > Tag | Optional                                                                                                                                                                                                 | ``-``                           |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | You can add tags when creating standard snapshots. Tags can help you to identify, classify, and search for your snapshots.                                                                               |                                 |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | A tag consists of a tag key and a tag value.                                                                                                                                                             |                                 |
-      |                         |                                                                                                                                                                                                          |                                 |
-      |                         | -  A tag key cannot start or end with a space, or start with **\_sys\_**. It can contain a maximum of 128 characters and contain letters, digits, spaces, and the following special characters: \_.:=+-@ |                                 |
-      |                         | -  A tag value can contain a maximum of 255 characters and contain letters, digits, spaces, and the following special characters: ``_.:/=+-@``                                                           |                                 |
-      +-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Parameter               | Description                                                                                                                                                                                     | Example Value                   |
+      +=========================+=================================================================================================================================================================================================+=================================+
+      | Region                  | Mandatory                                                                                                                                                                                       | eu-ch2                          |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | After you select a region, disks in the selected region will be displayed for you to choose from.                                                                                               |                                 |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Select Disk             | Mandatory                                                                                                                                                                                       | ``-``                           |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | Select a disk for which you want to create a snapshot.                                                                                                                                          |                                 |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Snapshot Name           | Mandatory                                                                                                                                                                                       | snapshot-01Created_from_evstest |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | The name can contain a maximum of 64 characters.                                                                                                                                                |                                 |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Snapshot Description    | Optional                                                                                                                                                                                        | ``-``                           |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | The description can contain up to 255 characters.                                                                                                                                               |                                 |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Snapshot Type           | The type of the snapshot. Only standard snapshot is supported currently.                                                                                                                        | Standard snapshot               |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
+      | Advanced Settings > Tag | Optional                                                                                                                                                                                        | ``-``                           |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | You can add tags when creating standard snapshots. Tags can help you to identify, classify, and search for your snapshots.                                                                      |                                 |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | A tag consists of a tag key and a tag value.                                                                                                                                                    |                                 |
+      |                         |                                                                                                                                                                                                 |                                 |
+      |                         | -  A tag key cannot start or end with a space, or start with **\_sys\_**. It can contain up to 128 characters including letters, digits, spaces, and the following special characters: \_.:=+-@ |                                 |
+      |                         | -  A tag value can contain up to 255 characters including letters, digits, spaces, and the following special characters: ``_.:/=+-@``                                                           |                                 |
+      +-------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------+
 
 #. Click **Create Now**.
 
@@ -159,9 +163,11 @@ Creating a Snapshot on the **Snapshots** Page
 
    After the snapshot status changes to **Available**, the snapshot has been created.
 
-   |image4|
+   |image6|
 
-.. |image1| image:: /_static/images/en-us_image_0000001933286285.jpg
-.. |image2| image:: /_static/images/en-us_image_0000002277743436.png
-.. |image3| image:: /_static/images/en-us_image_0000001933286285.jpg
-.. |image4| image:: /_static/images/en-us_image_0000002348345941.png
+.. |image1| image:: /_static/images/en-us_image_0000002301561710.png
+.. |image2| image:: /_static/images/en-us_image_0000002301721398.jpg
+.. |image3| image:: /_static/images/en-us_image_0000002277743436.png
+.. |image4| image:: /_static/images/en-us_image_0000002301561710.png
+.. |image5| image:: /_static/images/en-us_image_0000002301721398.jpg
+.. |image6| image:: /_static/images/en-us_image_0000002348345941.png
