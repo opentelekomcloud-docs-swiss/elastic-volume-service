@@ -32,15 +32,17 @@ Prerequisites
 Deleting EVS Disks
 ------------------
 
-#. Sign in to the console.
+#. Log in to the console.
 
-#. Click |image1| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
+#. Click |image1| in the upper left corner and select the desired region and project.
+
+#. Click |image2| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
 
    The **Elastic Volume Service** page is displayed.
 
 #. In the disk list, locate the target disk and choose **More** > **Delete** in the **Operation** column.
 
-#. (Optional) If multiple disks are to be deleted, select |image2| in front of each target disk and click **Delete** in the upper left area of the list.
+#. (Optional) If multiple disks are to be deleted, select |image3| in front of each target disk and click **Delete** in the upper left area of the list.
 
 #. On the displayed page, confirm the information and click **OK**.
 
@@ -51,5 +53,6 @@ Related Links
 
 For more deletion FAQs, see :ref:`Deletion <evs_01_0083>`.
 
-.. |image1| image:: /_static/images/en-us_image_0000001933286285.jpg
-.. |image2| image:: /_static/images/en-us_image_0238263087.png
+.. |image1| image:: /_static/images/en-us_image_0000002301561710.png
+.. |image2| image:: /_static/images/en-us_image_0000002301721398.jpg
+.. |image3| image:: /_static/images/en-us_image_0238263087.png

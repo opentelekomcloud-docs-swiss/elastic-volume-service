@@ -13,7 +13,9 @@ You can check the snapshot details, including the region and AZ, source disk inf
 Checking Snapshot Details
 -------------------------
 
-#. Sign in to the console.
+#. Log in to the console.
+
+#. Click |image1| in the upper left corner and select the desired region and project.
 
 #. Choose **Storage** > **Elastic Volume Service**.
 
@@ -58,3 +60,5 @@ An EVS snapshot has several statuses. :ref:`Table 1 <evs_01_0122__en-us_topic_02
    |                       |    -  When you roll back data from a snapshot, you can only roll back data to the source EVS disk. Rollback to a specific disk is not supported. |                                                   |
    |                       |    -  A snapshot can only be used for rollback when its source disk is in the **Available** or **Rollback failed** state.                        |                                                   |
    +-----------------------+--------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------+
+
+.. |image1| image:: /_static/images/en-us_image_0000002301561710.png

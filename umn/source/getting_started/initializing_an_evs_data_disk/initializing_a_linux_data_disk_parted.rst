@@ -27,6 +27,7 @@ Prerequisites
 -  You have logged in to the server.
 
    -  For how to log in to an ECS, see the *Elastic Cloud Server User Guide*.
+   -  For how to log in to a BMS, see the *Bare Metal Server User Guide*.
 
 Creating and Mounting a Partition
 ---------------------------------
@@ -226,7 +227,7 @@ The following example shows you how a new partition can be created on a new data
 
 #. Create a mount point.
 
-   **mkdir** *<mount-point>*
+   **mkdir** *mount-point*
 
    In this example, the **/mnt/sdc** mount point is created.
 
@@ -238,7 +239,7 @@ The following example shows you how a new partition can be created on a new data
 
 #. Mount the new partition on the created mount point.
 
-   **mount** *<disk-partition>* *<mount-point>*
+   **mount** *disk-partition* *mount-point*
 
    In this example, the **/dev/vdb1** partition is mounted on **/mnt/sdc**.
 
@@ -325,7 +326,7 @@ The following example uses UUIDs to identify disks in the **fstab** file. You ar
 
    -  fsck: The fsck option, which means whether to use fsck to check the disk during startup.
 
-      -  **0**: not use fsck.
+      -  **0**: The fsck option is not used.
 
       -  If the mount point is the root partition (**/**), this parameter must be set to **1**.
 
@@ -351,7 +352,7 @@ The following example uses UUIDs to identify disks in the **fstab** file. You ar
 
    c. Query the file system mounting information.
 
-      **mount** **\|** **grep** *<mount-point>*
+      **mount** **\|** **grep** *mount-point*
 
       In this example, run the following command:
 

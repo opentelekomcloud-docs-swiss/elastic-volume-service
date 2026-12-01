@@ -13,9 +13,11 @@ Tags can be used to categorize EVS disks, and users can quickly search for their
 Procedure
 ---------
 
-#. Sign in to the console.
+#. Log in to the console.
 
-#. Click |image1| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
+#. Click |image1| in the upper left corner and select the desired region and project.
+
+#. Click |image2| in the upper left corner and choose **Storage** > **Elastic Volume Service**.
 
    The **Elastic Volume Service** page is displayed.
 
@@ -25,7 +27,7 @@ Procedure
 
 #. Enter or select an existing tag in the text box under **Search by Tag**.
 
-#. (Optional) If disks containing multiple tags need to be queried, click |image2| to add tags.
+#. (Optional) If disks containing multiple tags need to be queried, click |image3| to add tags.
 
    You can add a maximum of 10 tags to search for disks. If you add more than one tag, only the disks containing all specified tags will be returned.
 
@@ -35,5 +37,6 @@ Procedure
 
    Disks owning the added tags are displayed in the list, and the search is complete.
 
-.. |image1| image:: /_static/images/en-us_image_0000001933286285.jpg
-.. |image2| image:: /_static/images/en-us_image_0000002301726638.png
+.. |image1| image:: /_static/images/en-us_image_0000002301561710.png
+.. |image2| image:: /_static/images/en-us_image_0000002301721398.jpg
+.. |image3| image:: /_static/images/en-us_image_0000002301726638.png
